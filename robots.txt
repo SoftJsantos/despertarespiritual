@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://despertarespiritual.vercel.app/sitemap.xml
